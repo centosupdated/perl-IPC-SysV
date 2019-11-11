@@ -7,7 +7,7 @@
 
 Name:           perl-IPC-SysV
 Version:        2.07
-Release:        397%{?dist}
+Release:        398%{?dist}
 Summary:        Object interface to System V IPC
 License:        GPL+ or Artistic
 Group:          Development/Libraries
@@ -67,6 +67,9 @@ make test
 %{_mandir}/man3/*
 
 %changelog
+* Fri Mar 29 2019 Jitka Plesnikova <jplesnik@redhat.com> - 2.07-398
+- Rebuild with enable hardening (bug #1636329)
+
 * Thu Feb 08 2018 Fedora Release Engineering <releng@fedoraproject.org> - 2.07-397
 - Rebuilt for https://fedoraproject.org/wiki/Fedora_28_Mass_Rebuild
 
